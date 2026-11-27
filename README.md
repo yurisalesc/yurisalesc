@@ -5,17 +5,15 @@
 
 - :church: **Creator of [missaspertodemim.com.br](https://missaspertodemim.com.br)** - A web application that helps Catholics find nearby Mass times in Brazil. Built with Python, FastAPI and PostgreSQL.
 
-- 🔭 I’m currently working on **LLM research**
+- 🔭 I’m currently working on ** artificial intelligence engineering research applied to the legal sector.**
 
-- 🌱 I’m currently learning **Clean Architecture, Design Patterns, LLMs**
+- 🌱 I’m currently learning **Clean Architecture, Design Patterns, LLMs, RAG Engineering**
 
 - 👯 I’m looking to collaborate on **python projects**
 
 - 📝 I sometimes write articles on [https://dev.to/yuricosta](https://dev.to/yuricosta)
 
 - 💬 Ask me about **python, django, fastapi**
-
-- ⚡ Fun fact **I love music but I don't know how to sing and play anything properly**
 
 <h3 align="left">Connect with me:</h3>
 <p>
