@@ -5,7 +5,7 @@
 
 - :church: **Creator of [missaspertodemim.com.br](https://missaspertodemim.com.br)** - A web application that helps Catholics find nearby Mass times in Brazil. Built with Python, FastAPI and PostgreSQL.
 
-- 🔭 I’m currently working on ** artificial intelligence engineering research applied to the legal sector.**
+- 🔭 I’m currently working on **artificial intelligence engineering research applied to the legal sector.**
 
 - 🌱 I’m currently learning **Clean Architecture, Design Patterns, LLMs, RAG Engineering**
 
