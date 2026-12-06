@@ -5,6 +5,8 @@
 
 - :church: **Creator of [missaspertodemim.com.br](https://missaspertodemim.com.br)** - A web application that helps Catholics find nearby Mass times in Brazil. Built with Python, FastAPI and PostgreSQL.
 
+- :robot: **Creator of [Skill Aggregator](https://skill-aggregator-omega.vercel.app/)** - A place to save your guardrails, personas, and output formats in Markdown and build your skills faster by plugging the blocks.
+
 - 🔭 I’m currently working on **artificial intelligence engineering research applied to the legal sector.**
 
 - 🌱 I’m currently learning **Clean Architecture, Design Patterns, LLMs, RAG Engineering**
